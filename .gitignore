@@ -1,0 +1,55 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.ovpn
+*.conf
+!.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Docker
+docker-compose.override.yml
+
+# Terraform / Infra
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.tfvars
+
+# Logs
+*.log
+logs/
